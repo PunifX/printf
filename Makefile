@@ -2,7 +2,7 @@ NAME = libftprintf.a
 SRC = ft_printf.c
 OBJS = $(SRC:.c=.o)
 AR = rcs
-CC = CC
+CC = cc
 FLAGS = -Wall -Wextra -Werror
 
 all: $(NAME)
@@ -11,8 +11,7 @@ $(NAME):$(OBJS)
 	$(AR) $(NAME) $(OBJS)
 %.o:%.c ft_printf.h
 	$(CC) $(FLAGS) -c $< -o $@
-
-clean
+clean:
 	rm -f $(OBJS)
 fclean:clean
 	rm -f $(NAME)
