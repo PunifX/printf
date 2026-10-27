@@ -1,7 +1,7 @@
 NAME = libftprintf.a
 SRC = ft_printf.c
 OBJS = $(SRC:.c=.o)
-AR = rcs
+AR = ar rcs
 CC = cc
 FLAGS = -Wall -Wextra -Werror
 

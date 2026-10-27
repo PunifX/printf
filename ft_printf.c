@@ -54,11 +54,5 @@ int ft_printf(const char *format, ...)
         index++;
     }
     va_end(argptr);
-}
-
-
-int main()
-{
-    ft_printf("salam%s,%c,%s\n","test", 65,"123");
-    printf("salam%s,%c,%s\n","test", 65,"123");
+    return (1);
 }
