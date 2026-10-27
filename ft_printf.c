@@ -15,9 +15,9 @@
 static void ft_function_choose(char format,va_list argptr)
 {
     if (format == 's')
-        ft_putstr_fd((char *)argptr,1);
+        ft_putstr_fd(va_arg(argptr, char *),1);
     else if (format == 'c')
-        ft_putchar_fd((char)argptr,1);
+        ft_putchar_fd(va_arg(argptr, int),1);
    /* else if (format == 'p')
         
     else if (format == 'd')
@@ -50,17 +50,15 @@ int ft_printf(const char *format, ...)
             ft_function_choose(format[index],argptr);
         }
         else
-        {
             ft_putchar_fd(format[index],1);
-        }
         index++;
     }
-    va_end (argptr);
+    va_end(argptr);
 }
 
 
 int main()
 {
-    ft_printf("salam%s\n","test");
-    printf("salam%s\n","test");
+    ft_printf("salam%s,%c,%s\n","test", 65,"123");
+    printf("salam%s,%c,%s\n","test", 65,"123");
 }
