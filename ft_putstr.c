@@ -12,16 +12,19 @@
 
 #include "ft_printf.h"
 
-void    ft_putstr(char *c)
+int ft_putstr(char *c)
 {
     size_t  index;
+    int size;
 
     index = 0;
+    size = 0;
     if (!c)
-        return (NULL);
+        return (-1);
     while(c[index])
     {
-        ft_putchar(c[index]);
+        size += ft_putchar(c[index]);
         index++;
     }
+    return(size);
 }

@@ -7,8 +7,8 @@
 #include <stdarg.h>
 
 int     ft_printf(const char *, ...);
-void    ft_putchar(char c);
-void    ft_putstr(char *c);
-
+int       ft_putchar(char c);
+int     ft_putstr(char *c);
+int     ft_putnumber(int n);
 
 #endif
