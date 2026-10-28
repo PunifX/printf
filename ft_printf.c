@@ -12,13 +12,13 @@
 
 #include "ft_printf.h"
 
-static void ft_function_choose(char format,va_list argptr)
+void ft_function_choose(char format,va_list argptr)
 {
     if (format == 's')
-        ft_putstr_fd(va_arg(argptr, char *),1);
+        ft_putstr(va_arg(argptr, char *));
     else if (format == 'c')
-        ft_putchar_fd(va_arg(argptr, int),1);
-   /* else if (format == 'p')
+        ft_putchar(va_arg(argptr, int));
+    /*else if (format == 'p')
         
     else if (format == 'd')
         
@@ -50,7 +50,7 @@ int ft_printf(const char *format, ...)
             ft_function_choose(format[index],argptr);
         }
         else
-            ft_putchar_fd(format[index],1);
+            ft_putchar(format[index]);
         index++;
     }
     va_end(argptr);
