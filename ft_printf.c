@@ -23,10 +23,10 @@ int ft_function_choose(char format,va_list argptr)
         size += ft_putchar(va_arg(argptr, int));
     else if (format == 'd')
         size += ft_putnumber(va_arg(argptr, int));
-    /*else if (format == 'p')
+    else if (format == 'p')
         
     
-        
+        /*
     else if (format == 'i')
         
     else if (format == 'u')

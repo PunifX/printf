@@ -30,6 +30,6 @@ int ft_putnumber(int n)
     }
     if (n > 9)
         size += ft_putnumber(n / 10);
-    size += ft_putchar(n + '0');
+    size += ft_putchar((n%10) + '0');
     return (size);
 }
