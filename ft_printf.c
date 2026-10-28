@@ -24,7 +24,7 @@ int ft_function_choose(char format,va_list argptr)
     else if (format == 'd')
         size += ft_putnumber(va_arg(argptr, int));
     else if (format == 'p')
-        
+        size += ft_printmemory(va_arg(argptr, void *));
     
         /*
     else if (format == 'i')
