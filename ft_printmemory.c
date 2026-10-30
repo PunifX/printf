@@ -12,31 +12,19 @@
 
 #include "ft_printf.h"
 
-static int  ft_puthex(unsigned char c)
+size_t  ft_hexlenght(void *pointer)
 {
-    size_t  size;
+    size_t           lenght;
+    unsigned long    ptr;
 
-    size = 0;
-    char base[16] = "0123456789abcdef";
-    size += ft_putchar(base[c % 16]);
-    size += ft_putchar(base[c / 16]);
-
-    return (size);
-}
-
-static  int ft_hexlenght(void *pointer)
-{
-    long    n;
-    size_t  len;
-
-    len = 0
-    n = (long)pointer;
-    while (n != 0)
+    ptr = (unsigned long)pointer;
+    lenght = 0;
+    while(ptr != 0)
     {
-        n /= 16;
-        len++;
+        ptr /= 16;
+        lenght++;
     }
-    return (len);
+    return (lenght);
 }
 
 int ft_printmemory(void *pointer)
@@ -47,10 +35,10 @@ int ft_printmemory(void *pointer)
 
     if (!pointer)
         return (0);
-    size_to_print = ft_hexlenght(void *pointer);
+    size_to_print = ft_hexlenght(pointer);
     size = 0;
     index = 2;
     size = ft_putstr("0x");
-        size += ft_puthex(pointer);
+    
     return (size);
 }

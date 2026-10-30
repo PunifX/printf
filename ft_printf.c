@@ -14,17 +14,14 @@
 
 int ft_function_choose(char format,va_list argptr)
 {
-    int size;
-
-    size = 0;
     if (format == 's')
-        size = ft_putstr(va_arg(argptr, char *));
+        ft_putstr(va_arg(argptr, char *));
     else if (format == 'c')
-        size += ft_putchar(va_arg(argptr, int));
+        ft_putchar(va_arg(argptr, int));
     else if (format == 'd')
-        size += ft_putnumber(va_arg(argptr, int));
+        ft_putnumber(va_arg(argptr, int));
     else if (format == 'p')
-        size += ft_printmemory(va_arg(argptr, void *));
+        ft_printmemory(va_arg(argptr, void *));
     
         /*
     else if (format == 'i')
@@ -56,10 +53,10 @@ int ft_printf(const char *format, ...)
         if (format[index] == '%')
         {
             index++;
-            size += ft_function_choose(format[index],argptr);
+            ft_function_choose(format[index],argptr);
         }
         else
-            size += ft_putchar(format[index]);
+            ft_putchar(format[index]);
         index++;
     }
     va_end(argptr);

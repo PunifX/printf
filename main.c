@@ -3,8 +3,8 @@
 int main()
 {
     char    buffer[] = "test";
-    ft_printf("salam%s,%c,%s,%d,%s,%p\n","test", 65,"123",123,buffer,&buffer);
-    printf("salam%s,%c,%s,%d,%s,%p\n","test", 65,"123",123,buffer,&buffer);
+    ft_printf("%p",&buffer);
+    printf("%p",&buffer);
 
 
     //to fix later diff ouputs decimal do work but the output is different
