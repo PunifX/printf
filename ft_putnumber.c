@@ -12,24 +12,20 @@
 
 #include "ft_printf.h"
 
-int ft_putnumber(int n)
+void ft_putnumber(int n)
 {
-    int size;
-
-    size = 0;
     if (n == -2147483648)
     {
-        size = ft_putstr("-2147483648");
-        return (size);
+        ft_putstr("-2147483648");
+        return ;
     }
     if (n < 0)
     {
         n *= -1;
-        size = ft_putchar('-');
+        ft_putchar('-');
         ft_putnumber(n);
     }
     if (n > 9)
-        size += ft_putnumber(n / 10);
-    size += ft_putchar((n%10) + '0');
-    return (size);
+        ft_putnumber(n / 10);
+    ft_putchar((n%10) + '0');
 }

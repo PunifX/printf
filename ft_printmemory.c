@@ -29,16 +29,14 @@ size_t  ft_hexlenght(void *pointer)
 
 int ft_printmemory(void *pointer)
 {
-    int size;
     size_t  index;
     size_t size_to_print;
 
     if (!pointer)
         return (0);
     size_to_print = ft_hexlenght(pointer);
-    size = 0;
     index = 2;
-    size = ft_putstr("0x");
+    ft_putstr("0x");
     
     return (size);
 }

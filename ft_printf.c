@@ -12,7 +12,7 @@
 
 #include "ft_printf.h"
 
-int ft_function_choose(char format,va_list argptr)
+void ft_function_choose(char format,va_list argptr)
 {
     if (format == 's')
         ft_putstr(va_arg(argptr, char *));
@@ -34,7 +34,6 @@ int ft_function_choose(char format,va_list argptr)
         
     else if (format == '%')
 */
-    return (size);
 }
 
 int ft_printf(const char *format, ...)
