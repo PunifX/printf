@@ -3,11 +3,7 @@
 int main()
 {
     char    buffer[] = "test";
-    ft_printf("%p",&buffer);
-    printf("%p",&buffer);
+    ft_printf("%c\n",'c');
+    printf("%c\n",'c');
 
-
-    //to fix later diff ouputs decimal do work but the output is different
-    //ft_printf("%d",ft_printf("salam%s,%c,%s\n","test", 65,"123"));
-    //printf("%d",printf("salam%s,%c,%s\n","test", 65,"123"));
 }
