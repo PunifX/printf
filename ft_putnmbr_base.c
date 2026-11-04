@@ -6,13 +6,34 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:18:01 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 17:42:44 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 17:54:21 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-static int	ft_puthex(unsigned long number)
+static int	ft_puthex_memory(unsigned long number)
+{
+	int	count;
+	int	size;
+
+	count = 0;
+	size = 0;
+		if (number >= 16)
+	{
+		count = ft_puthex_memory(number / 16);
+		if (count == -1)
+			return (-1);
+		size += count;
+	}
+	count = ft_putchar("0123456789abcdef"[(number % 16)]);
+	if (count == -1)
+		return (-1);
+	size += count;
+	return (size);
+}
+
+static int	ft_puthex(unsigned int number)
 {
 	int	count;
 	int	size;
@@ -33,7 +54,7 @@ static int	ft_puthex(unsigned long number)
 	return (size);
 }
 
-static int	ft_puthex_big(unsigned long number)
+static int	ft_puthex_big(unsigned int number)
 {
 	int	count;
 	int	size;
@@ -75,7 +96,7 @@ static int	ft_print_memory(unsigned long number)
 	if (count == -1)
 		return (-1);
 	size += 2;
-	count = ft_puthex(number);
+	count = ft_puthex_memory(number);
 	if (count == -1)
 		return (-1);
 	size += count;

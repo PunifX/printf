@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 11:09:39 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 15:16:29 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 17:52:47 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,8 +23,10 @@ static int	ft_checktype(const char *string, size_t index, va_list *args)
 		count = ft_putnmbr(va_arg(*args, long), string[index]);
 	if (string[index] == 's')
 		count = ft_putstr(va_arg(*args, char *));
-	if (string[index] == 'p' || string[index] == 'x' || string[index] == 'X')
+	if (string[index] == 'p')
 		count = ft_putnmbr_base(va_arg(*args, unsigned long), string[index]);
+	if (string[index] == 'x' || string[index] == 'X')
+		count = ft_putnmbr_base(va_arg(*args, unsigned int), string[index]);
 	if (string[index] == '%')
 		count = ft_putchar('%');
 	return (count);
