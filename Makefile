@@ -1,5 +1,5 @@
 NAME = libftprintf.a
-SRC = ft_printf.c ft_putchar.c ft_putnmbr.c ft_putstr.c ft_putnmbr_base.c ft_puthex.c
+SRC = ft_printf.c ft_putchar.c ft_putnmbr.c ft_putstr.c ft_putnmbr_base.c
 OBJS = $(SRC:.c=.o)
 AR = ar rcs
 CC = cc
