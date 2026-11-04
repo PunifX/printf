@@ -77,7 +77,8 @@ int	ft_printf(const char *string, ...)
 	int		size;
 	va_list	args;
 	size_t	index;
-
+	if (!string)
+		return (-1);
 	va_start(args, string);
 	size = 0;
 	index = 0;

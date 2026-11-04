@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:18:01 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 16:05:43 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 17:42:44 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ static int	ft_puthex(unsigned long number)
 
 	count = 0;
 	size = 0;
-	if (number > 16)
+		if (number >= 16)
 	{
 		count = ft_puthex(number / 16);
 		if (count == -1)
@@ -40,7 +40,7 @@ static int	ft_puthex_big(unsigned long number)
 
 	count = 0;
 	size = 0;
-	if (number > 16)
+	if (number >= 16)
 	{
 		count = ft_puthex_big(number / 16);
 		if (count == -1)
@@ -87,7 +87,7 @@ int	ft_putnmbr_base(unsigned long number, char Char)
 	int	size;
 
 	size = 0;
-	if (number == 0)
+	if (number == 0 && Char == 'p')
 		return (ft_printf_null(size));
 	if (Char == 'p')
 	{

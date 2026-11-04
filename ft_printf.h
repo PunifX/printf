@@ -23,6 +23,6 @@ int	ft_putchar(char Char);
 int	ft_putnmbr(long number, char Char);
 int	ft_putstr(char *String);
 int	ft_putnmbr_base(unsigned long number, char Char);
-int	main(void);
+
 
 #endif
