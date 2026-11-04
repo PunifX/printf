@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 09:00:12 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 12:02:08 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 14:53:53 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@
 int     ft_printf(const char *, ...);
 int     ft_putchar(char c);
 int     ft_putnmbr(long n,char c);
-int     ft_putstr(char *c);
+int     ft_putstr(char *string);
 int     ft_putnmbr_base(unsigned long n,char c);
 int     main();
 

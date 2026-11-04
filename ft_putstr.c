@@ -6,13 +6,13 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 09:03:50 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 09:22:38 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 14:53:45 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int ft_putstr(char *c)
+int ft_putstr(char *string)
 {
     size_t  index;
     int count;
@@ -21,14 +21,14 @@ int ft_putstr(char *c)
     count = 0;
     index = 0;
     size = 0;
-    if (!c)
+    if (!string)
     {
         count = ft_putstr("(null)");
         return (count);
     }
-    while(c[index])
+    while(string[index])
     {
-        count = ft_putchar(c[index]);
+        count = ft_putchar(string[index]);
         if (count == -1)
             return (-1);
         size += count;
