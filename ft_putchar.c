@@ -6,16 +6,16 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 11:27:59 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 09:22:07 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:30:20 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int ft_putchar(char c)
+int	ft_putchar(char Char)
 {
-    int size;
-    
-    size = write(1, &c, 1);
-    return (size);
+	int	size;
+
+	size = write(1, &Char, 1);
+	return (size);
 }
