@@ -1,5 +1,5 @@
 NAME = libftprintf.a
-SRC = ft_printf.c ft_putchar.c 
+SRC = ft_printf.c ft_putchar.c ft_putnmbr.c ft_putstr.c
 OBJS = $(SRC:.c=.o)
 AR = ar rcs
 CC = cc
@@ -17,4 +17,4 @@ fclean:clean
 	rm -f $(NAME)
 re:fclean all
 
-.PHONY: all clean fclean re
+.PHONY:clean

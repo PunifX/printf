@@ -6,25 +6,30 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 11:09:39 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/01 11:09:41 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 09:24:15 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-static int ft_checktype(const char *n, size_t index, int *size, va_list *args)
+static int ft_checktype(const char *n, size_t index, va_list *args)
 {
+    int count;
+
+    count = 0;
     if (n[index] == 'c')
-    {
-        if (ft_putchar(va_arg(*args, int),size) == -1)
-            return (-1);
-    }
-    return (1);
+        count = ft_putchar(va_arg(*args, int));
+    if (n[index] == 'd')
+        count = ft_putnmbr(va_arg(*args, int));
+    if (n[index] == 's')
+        count = ft_putstr(va_arg(*args, char *));
+    return (count);
 }
 
 int ft_printf(const char *n, ...)
 {
     int size;
+    int check;
     va_list args;
     size_t  index;
 
@@ -33,15 +38,26 @@ int ft_printf(const char *n, ...)
     index = 0;
     while(n[index])
     {
+        check = 0;
         if(n[index] == '%')
         {
-            if (ft_checktype(n, ++index, &size, &args) == -1)
+            check = ft_checktype(n, ++index,&args);
+            if (check == -1)
+            {
+                va_end(args);   
                 return (-1);
+            }
+            size += check;
         }
         else 
         {
-            if (ft_putchar(n[index],&size) == -1)
+            check = ft_putchar(n[index]) ;
+            if (check == -1)
+            {
+                va_end(args);   
                 return (-1);
+            }
+            size += check;
         }
         index++;
     }

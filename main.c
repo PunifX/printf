@@ -3,7 +3,7 @@
 int main()
 {
     char    buffer[] = "test";
-    ft_printf("%c\n",'c');
-    printf("%c\n",'c');
+    printf("%d\n",ft_printf("%d\n",123425435));
+    printf("%d",printf("%d\n",));
 
 }
