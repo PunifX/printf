@@ -3,7 +3,9 @@
 int main()
 {
     char    buffer[] = "test";
-    printf("%d\n",ft_printf("%% %s\n","test"));
-    printf("%d",printf("%% %s\n","test"));
+    printf("diali\n");
+    printf("%d\n",ft_printf("decimal:%d---int:%i---unsigned decimal:%u---String:%s---char:%c---pointer:%p---x sghrira:%x---X kbira:%X | ",-2147483648,-2147483648,-1,buffer,'\0',buffer,-1,-1));
+    printf("dialhom\n");
+    printf("%d",printf("decimal:%d---int:%i---unsigned decimal:%u---String:%s---char:%c---pointer:%p---x sghrira:%x---X kbira:%X | ",-2147483648,-2147483648,-1,buffer,'\0',buffer,-1,-1));
 
 }

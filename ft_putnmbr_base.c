@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:18:01 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 11:32:20 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/04 12:17:13 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ static int ft_puthex_big(unsigned long n)
     size = 0;
     if (n > 16)
     {
-        count = ft_puthex(n / 16);
+        count = ft_puthex_big(n / 16);
         if (count == -1)
             return(-1);
         size += count;
@@ -59,6 +59,13 @@ int ft_putnmbr_base(unsigned long n,char c)
     size = 0;
     count = 0;
     
+    if (n == 0)
+    {
+        count = ft_printf("(nil)");
+        if (count == -1)
+            return (-1);
+        return (count);
+    }
     if (c == 'p')
     {
         count = ft_putstr("0x");
