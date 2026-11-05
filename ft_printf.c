@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 11:09:39 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 17:52:47 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:50:13 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,6 +79,7 @@ int	ft_printf(const char *string, ...)
 	int		size;
 	va_list	args;
 	size_t	index;
+
 	if (!string)
 		return (-1);
 	va_start(args, string);

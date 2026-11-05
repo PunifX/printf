@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 08:31:35 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 16:20:05 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:49:49 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -82,24 +82,12 @@ static int	ft_put_unsigned_decimal(unsigned int number)
 
 int	ft_putnmbr(long number, char Char)
 {
-	int	count;
 	int	size;
 
 	size = 0;
-	count = 0;
 	if (Char == 'd' || Char == 'i')
-	{
-		count = ft_put_decimal_int((int)number);
-		if (count == -1)
-			return (-1);
-		size += count;
-	}
+		return (ft_put_decimal_int((int)number));
 	if (Char == 'u')
-	{
-		count = ft_put_unsigned_decimal((unsigned int)number);
-		if (count == -1)
-			return (-1);
-		size += count;
-	}
+		return (ft_put_unsigned_decimal((unsigned int)number));
 	return (size);
 }

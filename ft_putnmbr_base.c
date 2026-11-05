@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:18:01 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 17:54:21 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:50:01 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ static int	ft_puthex_memory(unsigned long number)
 
 	count = 0;
 	size = 0;
-		if (number >= 16)
+	if (number >= 16)
 	{
 		count = ft_puthex_memory(number / 16);
 		if (count == -1)
@@ -40,7 +40,7 @@ static int	ft_puthex(unsigned int number)
 
 	count = 0;
 	size = 0;
-		if (number >= 16)
+	if (number >= 16)
 	{
 		count = ft_puthex(number / 16);
 		if (count == -1)
@@ -75,17 +75,6 @@ static int	ft_puthex_big(unsigned int number)
 	return (size);
 }
 
-static int	ft_printf_null(int size)
-{
-	int	count;
-
-	count = ft_printf("(nil)");
-	if (count == -1)
-		return (-1);
-	size = count;
-	return (size);
-}
-
 static int	ft_print_memory(unsigned long number)
 {
 	int	count;
@@ -109,21 +98,12 @@ int	ft_putnmbr_base(unsigned long number, char Char)
 
 	size = 0;
 	if (number == 0 && Char == 'p')
-		return (ft_printf_null(size));
+		return (ft_printf("(nil)"));
 	if (Char == 'p')
-	{
-		size = ft_print_memory(number);
-		return (size);
-	}
+		return (ft_print_memory(number));
 	else if (Char == 'x')
-	{
-		size = ft_puthex(number);
-		return (size);
-	}
+		return (ft_puthex(number));
 	else if (Char == 'X')
-	{
-		size = ft_puthex_big(number);
-		return (size);
-	}
+		return (ft_puthex_big(number));
 	return (size);
 }

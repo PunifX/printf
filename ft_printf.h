@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 09:00:12 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/04 17:51:31 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:50:08 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 # define FT_PRINTF_H
 
 # include <stdarg.h>
-# include <stdio.h>
 # include <stdlib.h>
 # include <unistd.h>
 
@@ -23,6 +22,5 @@ int	ft_putchar(char Char);
 int	ft_putnmbr(long number, char Char);
 int	ft_putstr(char *String);
 int	ft_putnmbr_base(unsigned long number, char Char);
-
 
 #endif
