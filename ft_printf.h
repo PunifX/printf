@@ -6,7 +6,7 @@
 /*   By: yhanniou <yhanniou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 09:00:12 by yhanniou          #+#    #+#             */
-/*   Updated: 2026/11/05 08:50:08 by yhanniou         ###   ########.fr       */
+/*   Updated: 2026/11/05 09:06:30 by yhanniou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@
 # include <stdarg.h>
 # include <stdlib.h>
 # include <unistd.h>
+# include <stdio.h>
+# include <limits.h>
 
 int	ft_printf(const char *String, ...);
 int	ft_putchar(char Char);
