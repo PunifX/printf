@@ -3,18 +3,19 @@ SRC = ft_printf.c ft_putchar.c ft_putnmbr.c ft_putstr.c ft_putnmbr_base.c
 OBJS = $(SRC:.c=.o)
 AR = ar rcs
 CC = cc
-FLAGS = -Wall -Wextra -Werror
+RM = rm -rf
+CFLAGS = -Wall -Wextra -Werror
 
 all: $(NAME)
 
-$(NAME):$(OBJS)
-	$(AR) $(NAME) $(OBJS)
+$(NAME): $(OBJS)
+	$(AR) $@ $^
 %.o:%.c ft_printf.h
-	$(CC) $(FLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) -c $< -o $@
 clean:
-	rm -f $(OBJS)
+	$(RM) $(OBJS)
 fclean:clean
-	rm -f $(NAME)
+	$(RM) $(NAME)
 re:fclean all
 
 .PHONY:clean
