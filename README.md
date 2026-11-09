@@ -37,6 +37,8 @@ cc -Wall -Wextra -Werror your_file.c libftprintf.a -o program_name
 
 - Variadic function: https://en.wikipedia.org/wiki/Variadic_function , https://www.geeksforgeeks.org/c/variadic-functions-in-c/ , https://en.cppreference.com/cpp/utility/variadic/va_list , https://en.cppreference.com/c/variadic/va_list
 
+- Registers && va_list / va_args / va_start : https://refspecs.linuxfoundation.org/elf/x86_64-SysV-psABI.pdf / https://blog.holbertonschool.com/hack-virtual-memory-stack-registers-assembly-code/ / https://abdelhalimelbouaami.medium.com/unlocking-the-mystery-of-va-list-understanding-variable-arguments-in-c-a7b2323cf6d3
+
 ### Use of AI
 
 AI was used only as a learning aid, under strict rules I gave it:
